@@ -36,20 +36,19 @@ dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:
 dbus-update-activation-environment: setting GDMSESSION=lightdm-xsession
 dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/0/bus
 dbus-update-activation-environment: setting _=/usr/bin/dbus-update-activation-environment
-** Message: 01:46:23.104: Failed to fetch _NET_NUMBER_OF_DESKTOPS; assuming 1
-** Message: 01:46:23.106: Failed to get _NET_WORKAREA; using full screen dimensions
-** Message: 01:46:23.107: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
-** Message: 01:46:23.107: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+** Message: 02:29:48.563: Failed to fetch _NET_NUMBER_OF_DESKTOPS; assuming 1
+** Message: 02:29:48.565: Failed to get _NET_WORKAREA; using full screen dimensions
+** Message: 02:29:48.567: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+** Message: 02:29:48.569: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
 /usr/bin/iceauth:  creating new authority file /run/user/0/ICEauthority
 gpg-agent: a gpg-agent is already running - not starting a new one
-** Message: 01:46:24.586: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+** Message: 02:29:50.372: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
 
-(xfwm4:1163): xfwm4-WARNING **: 01:46:24.911: Unsupported GL renderer (llvmpipe (LLVM 21.1.8, 256 bits)).
+(xfwm4:1082): xfwm4-WARNING **: 02:29:50.648: Unsupported GL renderer (llvmpipe (LLVM 21.1.8, 256 bits)).
 
-(polkit-mate-authentication-agent-1:1621): GLib-CRITICAL **: 01:46:33.756: g_variant_new_string: assertion 'string != NULL' failed
+(polkit-mate-authentication-agent-1:1531): GLib-CRITICAL **: 02:29:57.570: g_variant_new_string: assertion 'string != NULL' failed
 
-(polkit-mate-authentication-agent-1:1621): polkit-mate-1-WARNING **: 01:46:33.788: Failed to register client: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.gnome.SessionManager was not provided by any .service files
-blueman-applet 01.46.36 WARNING  PluginManager:153 __load_plugin: Not loading PPPSupport because its conflict has higher priority
-blueman-applet 01.46.36 WARNING  PluginManager:153 __load_plugin: Not loading DhcpClient because its conflict has higher priority
-blueman-applet 01.46.36 WARNING  DiscvManager:122 update_menuitems: warning: Adapter is None
-qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")
+(polkit-mate-authentication-agent-1:1531): polkit-mate-1-WARNING **: 02:29:57.591: Failed to register client: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.gnome.SessionManager was not provided by any .service files
+blueman-applet 02.30.00 WARNING  PluginManager:153 __load_plugin: Not loading PPPSupport because its conflict has higher priority
+blueman-applet 02.30.00 WARNING  PluginManager:153 __load_plugin: Not loading DhcpClient because its conflict has higher priority
+blueman-applet 02.30.00 WARNING  DiscvManager:122 update_menuitems: warning: Adapter is None
